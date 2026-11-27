@@ -7,4 +7,5 @@
 - [Gérer Git dans Galeata](git)
 - [Mascotte tortue](mascot)
 - [MCP interne](mcp)
+- [Relais de plantages : signalement sans compte GitHub](crash-relay)
 - [Tests et contrôles](checks)
