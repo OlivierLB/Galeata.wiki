@@ -1,4 +1,4 @@
-[Français](FR-mascot) · [English](EN-mascot)
+[English](EN-mascot) · [Français](FR-mascot) · [Español](ES-mascot) · [Português (Brasil)](PT-BR-mascot) · [Deutsch](DE-mascot)
 
 # Mascotte tortue
 

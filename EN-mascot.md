@@ -1,6 +1,6 @@
-[Français](FR-mascot) · [English](EN-mascot)
+[English](EN-mascot) · [Français](FR-mascot) · [Español](ES-mascot) · [Português (Brasil)](PT-BR-mascot) · [Deutsch](DE-mascot)
 
-> Automatically translated from French with Argos Translate. The French version is the reference; the application interface is currently in French.
+> Automatically translated from French with Argos Translate. The French version is the editorial source. The application defaults to English; French is available in Preferences.
 
 <a id="mascotte-tortue"></a>
 

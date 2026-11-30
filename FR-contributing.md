@@ -1,4 +1,4 @@
-[Français](FR-contributing) · [English](EN-contributing)
+[English](EN-contributing) · [Français](FR-contributing) · [Español](ES-contributing) · [Português (Brasil)](PT-BR-contributing) · [Deutsch](DE-contributing)
 
 # Contribuer à Galeata
 
@@ -7,7 +7,37 @@ Les corrections et améliorations sont les bienvenues dans le projet officiel. P
 1. Créez un fork et une branche consacrée à votre changement.
 2. Suivez les instructions de [développement](FR-development) et les conventions de [CLAUDE.md](https://github.com/OlivierLB/Galeata/blob/main/CLAUDE.md).
 3. Vérifiez les changements avec les commandes adaptées décrites dans le [guide de développement](FR-development).
-4. Ouvrez une pull request vers `main`, en expliquant le problème, le changement et les vérifications réalisées.
+4. Ouvrez une pull request vers `main` avec le modèle adapté décrit ci-dessous.
+
+## Traductions obligatoires
+
+Chaque évolution doit être utilisable en anglais (`en`), français (`fr`), espagnol (`es`), portugais brésilien (`pt-BR`) et allemand (`de`). L’anglais reste la langue par défaut et de secours.
+
+Tout texte ajouté ou modifié doit avoir ses cinq traductions dans le domaine correspondant de `src/i18n/`, avec les mêmes clés et paramètres. Cela comprend les erreurs, les messages persistés, les validations, les infobulles et les libellés d’accessibilité. Le repli anglais sert à la robustesse et ne remplace pas une traduction manquante. Les contenus utilisateur, les noms techniques et les sorties externes restent inchangés.
+
+Vérifiez les libellés allemands longs et les fenêtres étroites : aucun bouton ou champ ne doit déborder, et un changement de langue doit conserver les saisies. Utilisez les variables visuelles existantes.
+
+Pour la documentation, modifiez les sources de `docs/fr/`, puis régénérez les quatre traductions avec `npm run docs:translate`. Incluez les guides générés et leurs caches dans la même contribution. Les instructions de génération sont dans le [guide de traduction](FR-translation).
+
+Avant de committer, exécutez `npm run i18n:check`, `npm test` et `npm run docs:check-translations`, ainsi que les contrôles propres au changement. La CI vérifie les catalogues et les traductions documentaires sans télécharger de modèle. Remplissez la checklist multilingue du modèle MR/PR.
+
+## Format des MR/PR
+
+Chaque MR (GitLab) ou PR (GitHub) utilise l'un de ces trois modèles. Le titre suit Conventional Commits, par exemple `feat: add session search` ou `fix: preserve terminal selection` ; la description est rédigée en français.
+
+| Type | Quand l'utiliser | GitHub | GitLab |
+| --- | --- | --- | --- |
+| Standard | Fonctionnalité, amélioration ou changement mixte | [Modèle par défaut](https://github.com/OlivierLB/Galeata/blob/main/.github/pull_request_template.md) | [Default](https://github.com/OlivierLB/Galeata/blob/main/.gitlab/merge_request_templates/Default.md) |
+| Correction | Bug avec un comportement attendu à rétablir | [Correction](https://github.com/OlivierLB/Galeata/blob/main/.github/PULL_REQUEST_TEMPLATE/correction.md) | [Correction](https://github.com/OlivierLB/Galeata/blob/main/.gitlab/merge_request_templates/Correction.md) |
+| Maintenance | Documentation, dépendances, CI, tests seuls ou refactoring sans changement fonctionnel | [Maintenance](https://github.com/OlivierLB/Galeata/blob/main/.github/PULL_REQUEST_TEMPLATE/maintenance.md) | [Maintenance](https://github.com/OlivierLB/Galeata/blob/main/.gitlab/merge_request_templates/Maintenance.md) |
+
+Sur GitHub, le modèle standard sert de description par défaut ; pour un autre type, copiez le contenu du fichier correspondant. Sur GitLab, sélectionnez le modèle dans la liste des modèles de description. Ces modèles seront proposés par la plateforme une fois intégrés à la branche par défaut.
+
+Les trois modèles gardent les mêmes rubriques, dans le même ordre : **Contexte**, **Changements**, **Vérifications**, **Risques et déploiement**, **Références**. Conservez ces rubriques, remplacez les indications par des faits et retirez les commentaires d'aide. Une phrase par rubrique suffit pour une petite MR. Une rubrique sans application porte « Sans objet » avec une raison courte.
+
+Dans les vérifications, indiquez les commandes réellement exécutées et leurs résultats, puis les contrôles non exécutés avec leur raison. Ajoutez les observations manuelles utiles, notamment pour une modification visuelle. Pour une correction, décrivez la reproduction et le comportement avant/après. Mentionnez les migrations, compatibilités ou actions de déploiement uniquement lorsqu'elles s'appliquent.
+
+Les agents doivent lire et remplir le modèle même lors d'une création par CLI ou MCP, puis actualiser la description si le périmètre change. Les règles durables sont dans [CLAUDE.md](https://github.com/OlivierLB/Galeata/blob/main/CLAUDE.md#merge-requests-et-pull-requests) et [AGENTS.md](https://github.com/OlivierLB/Galeata/blob/main/AGENTS.md).
 
 ## Licence des contributions
 

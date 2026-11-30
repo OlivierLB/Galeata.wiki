@@ -1,4 +1,4 @@
-[Français](FR-webview-recovery) · [English](EN-webview-recovery)
+[English](EN-webview-recovery) · [Français](FR-webview-recovery) · [Español](ES-webview-recovery) · [Português (Brasil)](PT-BR-webview-recovery) · [Deutsch](DE-webview-recovery)
 
 # Écran noir et arrêt du moteur d’affichage
 

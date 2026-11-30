@@ -1,4 +1,4 @@
-[Français](FR-crash-relay) · [English](EN-crash-relay)
+[English](EN-crash-relay) · [Français](FR-crash-relay) · [Español](ES-crash-relay) · [Português (Brasil)](PT-BR-crash-relay) · [Deutsch](DE-crash-relay)
 
 # Relais de plantages : signalement sans compte GitHub
 

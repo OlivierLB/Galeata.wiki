@@ -1,12 +1,12 @@
 # Galeata
 
-[Français](FR-Home) · [English](EN-Home)
+[![M8ven Score](https://m8ven.ai/badge/mcp/olivierlb-galeata-snaxau)](https://m8ven.ai/mcp/olivierlb-galeata-snaxau?s=readme)
 
-Un IDE local pour développer avec Codex et Claude Code : fichiers, code, terminal, Git et plan vivant dans le même espace.
+[English](EN-Home) · [Français](FR-Home) · [Español](ES-Home) · [Português (Brasil)](PT-BR-Home) · [Deutsch](DE-Home)
 
 A local IDE for developing with Codex and Claude Code: files, code, terminal, Git and a live plan in one workspace.
 
-**Linux x86_64 · Version 0.1.0 en développement / in development.**
+**Linux x86_64 · Version 0.1.0 in development.**
 
 ## Installation
 
@@ -14,24 +14,22 @@ A local IDE for developing with Codex and Claude Code: files, code, terminal, Gi
 curl -fsSL https://raw.githubusercontent.com/OlivierLB/Galeata/main/install.sh | sh
 ```
 
-Sans sudo. Claude Code ou Codex est nécessaire pour utiliser les agents. L’interface est actuellement en français.
+No sudo required. Claude Code or Codex is required to use agents. The interface defaults to English. Choose French, Spanish, Brazilian Portuguese or German globally or by domain in **Preferences → General → Language**.
 
-No sudo required. Claude Code or Codex is required to use agents. The application interface is currently in French.
+## Documentation
 
-| | Français | English |
-| --- | --- | --- |
-| Documentation | [Accueil](FR-Home) | [Home](EN-Home) |
-| Installation | [Guide](FR-installation) | [Guide](EN-installation) |
-| Développement / Development | [Guide](FR-development) | [Guide](EN-development) |
-| Validation | [État des vérifications](FR-validation) | [Verification status](EN-validation) |
-| Contributions | [Contribuer](FR-contributing) | [Contributing](EN-contributing) |
-| Sécurité / Security | [Signaler une vulnérabilité](FR-security) | [Report a vulnerability](EN-security) |
+| | English | Français | Español | Português (Brasil) | Deutsch |
+| --- | --- | --- | --- | --- | --- |
+| Documentation | [Home](EN-Home) | [Home](FR-Home) | [Home](ES-Home) | [Home](PT-BR-Home) | [Home](DE-Home) |
+| Installation | [Guide](EN-installation) | [Guide](FR-installation) | [Guide](ES-installation) | [Guide](PT-BR-installation) | [Guide](DE-installation) |
+| Development | [Guide](EN-development) | [Guide](FR-development) | [Guide](ES-development) | [Guide](PT-BR-development) | [Guide](DE-development) |
+| Validation | [Guide](EN-validation) | [Guide](FR-validation) | [Guide](ES-validation) | [Guide](PT-BR-validation) | [Guide](DE-validation) |
+| Contributing | [Guide](EN-contributing) | [Guide](FR-contributing) | [Guide](ES-contributing) | [Guide](PT-BR-contributing) | [Guide](DE-contributing) |
+| Security | [Guide](EN-security) | [Guide](FR-security) | [Guide](ES-security) | [Guide](PT-BR-security) | [Guide](DE-security) |
 
-## Licence / License
+## License
 
-[PolyForm Shield 1.0.0](https://github.com/OlivierLB/Galeata/blob/main/LICENSE). Code source disponible ; ce n’est pas une licence open source au sens de l’OSI.
-
-Source available; this is not an OSI-approved open source license. The official license text governs.
+[PolyForm Shield 1.0.0](https://github.com/OlivierLB/Galeata/blob/main/LICENSE). Source available; this is not an OSI-approved open source license. The official license text governs.
 
 ---
-> Page générée depuis [`README.md`](https://github.com/OlivierLB/Galeata/blob/main/README.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`README.md`](https://github.com/OlivierLB/Galeata/blob/main/README.md). Edit this file in the repository; do not edit the wiki.

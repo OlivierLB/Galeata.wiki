@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-mascot) · [English](EN-mascot)
+[English](EN-mascot) · [Français](FR-mascot) · [Español](ES-mascot) · [Português (Brasil)](PT-BR-mascot) · [Deutsch](DE-mascot)
 
 ---
-> Page générée depuis [`docs/mascot.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/mascot.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/mascot.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/mascot.md). Edit this file in the repository; do not edit the wiki.

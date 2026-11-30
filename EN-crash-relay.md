@@ -1,6 +1,6 @@
-[Français](FR-crash-relay) · [English](EN-crash-relay)
+[English](EN-crash-relay) · [Français](FR-crash-relay) · [Español](ES-crash-relay) · [Português (Brasil)](PT-BR-crash-relay) · [Deutsch](DE-crash-relay)
 
-> Automatically translated from French with Argos Translate. The French version is the reference; the application interface is currently in French.
+> Automatically translated from French with Argos Translate. The French version is the editorial source. The application defaults to English; French is available in Preferences.
 
 <a id="relais-de-plantages--signalement-sans-compte-github"></a>
 

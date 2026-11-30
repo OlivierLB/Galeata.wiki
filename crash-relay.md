@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-crash-relay) · [English](EN-crash-relay)
+[English](EN-crash-relay) · [Français](FR-crash-relay) · [Español](ES-crash-relay) · [Português (Brasil)](PT-BR-crash-relay) · [Deutsch](DE-crash-relay)
 
 ---
-> Page générée depuis [`docs/crash-relay.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/crash-relay.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/crash-relay.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/crash-relay.md). Edit this file in the repository; do not edit the wiki.

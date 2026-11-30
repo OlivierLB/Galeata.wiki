@@ -1,6 +1,6 @@
-[Français](FR-development) · [English](EN-development)
+[English](EN-development) · [Français](FR-development) · [Español](ES-development) · [Português (Brasil)](PT-BR-development) · [Deutsch](DE-development)
 
-> Automatically translated from French with Argos Translate. The French version is the reference; the application interface is currently in French.
+> Automatically translated from French with Argos Translate. The French version is the editorial source. The application defaults to English; French is available in Preferences.
 
 <a id="développer-et-compiler"></a>
 

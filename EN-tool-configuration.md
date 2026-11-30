@@ -1,6 +1,6 @@
-[Français](FR-tool-configuration) · [English](EN-tool-configuration)
+[English](EN-tool-configuration) · [Français](FR-tool-configuration) · [Español](ES-tool-configuration) · [Português (Brasil)](PT-BR-tool-configuration) · [Deutsch](DE-tool-configuration)
 
-> Automatically translated from French with Argos Translate. The French version is the reference; the application interface is currently in French.
+> Automatically translated from French with Argos Translate. The French version is the editorial source. The application defaults to English; French is available in Preferences.
 
 <a id="configuration-des-outils-ia"></a>
 

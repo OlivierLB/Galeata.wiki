@@ -1,4 +1,4 @@
-[Français](FR-installation) · [English](EN-installation)
+[English](EN-installation) · [Français](FR-installation) · [Español](ES-installation) · [Português (Brasil)](PT-BR-installation) · [Deutsch](DE-installation)
 
 # Installer Galeata
 

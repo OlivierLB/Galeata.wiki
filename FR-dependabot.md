@@ -1,4 +1,4 @@
-[Français](FR-dependabot) · [English](EN-dependabot)
+[English](EN-dependabot) · [Français](FR-dependabot) · [Español](ES-dependabot) · [Português (Brasil)](PT-BR-dependabot) · [Deutsch](DE-dependabot)
 
 # Dependabot : traitement des retours
 

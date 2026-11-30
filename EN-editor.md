@@ -1,6 +1,6 @@
-[Français](FR-editor) · [English](EN-editor)
+[English](EN-editor) · [Français](FR-editor) · [Español](ES-editor) · [Português (Brasil)](PT-BR-editor) · [Deutsch](DE-editor)
 
-> Automatically translated from French with Argos Translate. The French version is the reference; the application interface is currently in French.
+> Automatically translated from French with Argos Translate. The French version is the editorial source. The application defaults to English; French is available in Preferences.
 
 <a id="écrire-et-naviguer-dans-le-code"></a>
 

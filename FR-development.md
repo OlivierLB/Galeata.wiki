@@ -1,4 +1,4 @@
-[Français](FR-development) · [English](EN-development)
+[English](EN-development) · [Français](FR-development) · [Español](ES-development) · [Português (Brasil)](PT-BR-development) · [Deutsch](DE-development)
 
 # Développer et compiler
 

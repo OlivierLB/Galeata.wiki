@@ -1,6 +1,6 @@
-[Français](FR-git) · [English](EN-git)
+[English](EN-git) · [Français](FR-git) · [Español](ES-git) · [Português (Brasil)](PT-BR-git) · [Deutsch](DE-git)
 
-> Automatically translated from French with Argos Translate. The French version is the reference; the application interface is currently in French.
+> Automatically translated from French with Argos Translate. The French version is the editorial source. The application defaults to English; French is available in Preferences.
 
 <a id="gérer-git-dans-galeata"></a>
 

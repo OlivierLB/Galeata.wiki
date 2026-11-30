@@ -1,4 +1,4 @@
-[Français](FR-editor) · [English](EN-editor)
+[English](EN-editor) · [Français](FR-editor) · [Español](ES-editor) · [Português (Brasil)](PT-BR-editor) · [Deutsch](DE-editor)
 
 # Écrire et naviguer dans le code
 

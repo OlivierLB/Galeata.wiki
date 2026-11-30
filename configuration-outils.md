@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-tool-configuration) · [English](EN-tool-configuration)
+[English](EN-tool-configuration) · [Français](FR-tool-configuration) · [Español](ES-tool-configuration) · [Português (Brasil)](PT-BR-tool-configuration) · [Deutsch](DE-tool-configuration)
 
 ---
-> Page générée depuis [`docs/configuration-outils.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/configuration-outils.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/configuration-outils.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/configuration-outils.md). Edit this file in the repository; do not edit the wiki.

@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-validation) · [English](EN-validation)
+[English](EN-validation) · [Français](FR-validation) · [Español](ES-validation) · [Português (Brasil)](PT-BR-validation) · [Deutsch](DE-validation)
 
 ---
-> Page générée depuis [`docs/validation.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/validation.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/validation.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/validation.md). Edit this file in the repository; do not edit the wiki.

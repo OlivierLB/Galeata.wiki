@@ -1,4 +1,4 @@
-[Français](FR-checks) · [English](EN-checks)
+[English](EN-checks) · [Français](FR-checks) · [Español](ES-checks) · [Português (Brasil)](PT-BR-checks) · [Deutsch](DE-checks)
 
 # Tests et contrôles
 

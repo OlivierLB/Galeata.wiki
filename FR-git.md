@@ -1,4 +1,4 @@
-[Français](FR-git) · [English](EN-git)
+[English](EN-git) · [Français](FR-git) · [Español](ES-git) · [Português (Brasil)](PT-BR-git) · [Deutsch](DE-git)
 
 # Gérer Git dans Galeata
 

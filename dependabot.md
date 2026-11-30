@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-dependabot) · [English](EN-dependabot)
+[English](EN-dependabot) · [Français](FR-dependabot) · [Español](ES-dependabot) · [Português (Brasil)](PT-BR-dependabot) · [Deutsch](DE-dependabot)
 
 ---
-> Page générée depuis [`docs/dependabot.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/dependabot.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/dependabot.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/dependabot.md). Edit this file in the repository; do not edit the wiki.

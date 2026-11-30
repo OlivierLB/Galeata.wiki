@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-checks) · [English](EN-checks)
+[English](EN-checks) · [Français](FR-checks) · [Español](ES-checks) · [Português (Brasil)](PT-BR-checks) · [Deutsch](DE-checks)
 
 ---
-> Page générée depuis [`docs/checks.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/checks.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/checks.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/checks.md). Edit this file in the repository; do not edit the wiki.

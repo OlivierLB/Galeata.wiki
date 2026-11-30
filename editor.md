@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-editor) · [English](EN-editor)
+[English](EN-editor) · [Français](FR-editor) · [Español](ES-editor) · [Português (Brasil)](PT-BR-editor) · [Deutsch](DE-editor)
 
 ---
-> Page générée depuis [`docs/editor.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/editor.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/editor.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/editor.md). Edit this file in the repository; do not edit the wiki.

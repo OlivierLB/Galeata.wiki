@@ -1,6 +1,6 @@
-[Français](FR-webview-recovery) · [English](EN-webview-recovery)
+[English](EN-webview-recovery) · [Français](FR-webview-recovery) · [Español](ES-webview-recovery) · [Português (Brasil)](PT-BR-webview-recovery) · [Deutsch](DE-webview-recovery)
 
-> Automatically translated from French with Argos Translate. The French version is the reference; the application interface is currently in French.
+> Automatically translated from French with Argos Translate. The French version is the editorial source. The application defaults to English; French is available in Preferences.
 
 <a id="écran-noir-et-arrêt-du-moteur-daffichage"></a>
 

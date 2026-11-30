@@ -1,6 +1,6 @@
-# Documentation déplacée / Documentation moved
+# Documentation moved
 
-[Français](FR-mcp) · [English](EN-mcp)
+[English](EN-mcp) · [Français](FR-mcp) · [Español](ES-mcp) · [Português (Brasil)](PT-BR-mcp) · [Deutsch](DE-mcp)
 
 ---
-> Page générée depuis [`docs/mcp.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/mcp.md) : modifiez la source française dans le dépôt, pas le wiki.
+> Generated from [`docs/mcp.md`](https://github.com/OlivierLB/Galeata/blob/main/docs/mcp.md). Edit this file in the repository; do not edit the wiki.

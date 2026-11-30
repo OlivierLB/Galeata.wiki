@@ -1,10 +1,12 @@
-[Français](FR-Home) · [English](EN-Home)
+[English](EN-Home) · [Français](FR-Home) · [Español](ES-Home) · [Português (Brasil)](PT-BR-Home) · [Deutsch](DE-Home)
 
 # Galeata
 
 Un IDE local pour développer avec vos agents : fichiers, code, terminal, Git, plan vivant et reprise de sessions dans le même espace.
 
 **Version 0.1.0 en développement. Linux uniquement pour cette première version.** La compilation, les tests et le paquet Debian sont validés dans la CI. Les essais interactifs et les connexions aux comptes restent à effectuer ; voir [l’état des vérifications](FR-validation).
+
+L’interface démarre en anglais. Le français, l’espagnol, le portugais brésilien, l’allemand et les exceptions par domaine sont disponibles dans les préférences. Le README et le wiki présentent la documentation anglaise en premier ; la version française reste accessible par les liens de langue.
 
 ## Documentation
 
@@ -22,6 +24,7 @@ Un IDE local pour développer avec vos agents : fichiers, code, terminal, Git, p
 - [Maintenance des dépendances](FR-dependabot)
 - [Contribuer](FR-contributing)
 - [Sécurité](FR-security)
+- [Politique de confidentialité](FR-privacy)
 - [Traduction de la documentation](FR-translation)
 
 ## Fonctions de cette version
@@ -41,6 +44,7 @@ Un IDE local pour développer avec vos agents : fichiers, code, terminal, Git, p
 - `Tab` place le brouillon dans la file de la conversation, pour Codex comme pour Claude. Les messages partent un par un après la fin complète du tour précédent, y compris dans un autre onglet ; si l’agent est déjà au repos, le premier part immédiatement. Une autorisation ou une question en attente bloque l’envoi. Un échec ou une interruption met la file en pause ; vous pouvez la reprendre ou retirer un message. `Entrée` conserve l’envoi immédiat. La file reste en mémoire tant que la conversation est ouverte.
 - [Mascotte tortue](FR-mascot) animée en bas de la barre de navigation : réflexion, écriture, outils, attente et célébrations, avec pause et respect de la réduction des animations.
 - Bouton « Texte uniquement » pour masquer puis réafficher commandes, outils et raisonnements ; le choix est mémorisé et les demandes d’autorisation restent accessibles.
+- MCP : consultation des contrôles et passations, contexte éditeur partagé sur autorisation, opérations ciblées sur le plan, réservations coopératives de fichiers et navigation sémantique autorisée par projet. Voir le [contrat MCP](FR-mcp).
 - Activité et sous-agents déclarés via MCP ; métadonnées historiques lorsqu’elles sont disponibles ; passations et signalement des fichiers revendiqués par plusieurs agents.
 - Restauration des fichiers ouverts, palette `Ctrl P`, sauvegarde `Ctrl S`, panneau terminal avec Ctrl et la touche accent grave.
 
