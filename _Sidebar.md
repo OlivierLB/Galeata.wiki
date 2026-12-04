@@ -8,9 +8,11 @@
 - [Develop and compile](EN-development)
 - [Galeata](EN-Home)
 - [Install Galeata](EN-installation)
+- [Isolated work in conversations](EN-missions)
 - [Manage Git in Galeata](EN-git)
 - [MCP Internal](EN-mcp)
 - [Privacy Policy](EN-privacy)
+- [Public website](EN-publication)
 - [Relays of crashes: report without account GitHub](EN-crash-relay)
 - [Security](EN-security)
 - [Tests and checks](EN-checks)
@@ -37,8 +39,10 @@
 - [Politique de confidentialité](FR-privacy)
 - [Relais de plantages : signalement sans compte GitHub](FR-crash-relay)
 - [Sécurité](FR-security)
+- [Site public](FR-publication)
 - [Tests et contrôles](FR-checks)
 - [Traduction de la documentation](FR-translation)
+- [Travail isolé dans les conversations](FR-missions)
 
 **[Español](ES-Home)**
 
@@ -58,6 +62,8 @@
 - [Pruebas y cheques](ES-checks)
 - [Relés de accidentes: informe sin cuenta GitHub](ES-crash-relay)
 - [Seguridad](ES-security)
+- [Sitio web público](ES-publication)
+- [Trabajo aislado en conversaciones](ES-missions)
 - [Traducción de la documentación](ES-translation)
 
 **[Português (Brasil)](PT-BR-Home)**
@@ -77,7 +83,9 @@
 - [Política de Privacidade](PT-BR-privacy)
 - [Relés de falhas: relatório sem conta GitHub](PT-BR-crash-relay)
 - [Segurança](PT-BR-security)
+- [Sítio Web público](PT-BR-publication)
 - [Tela preta e tela de desligamento do motor](PT-BR-webview-recovery)
+- [Trabalho isolado em conversas](PT-BR-missions)
 - [Tradução da documentação](PT-BR-translation)
 
 **[Deutsch](DE-Home)**
@@ -88,7 +96,9 @@
 - [Entwickeln und Kompilieren](DE-development)
 - [Galeata](DE-Home)
 - [Installieren Galeata](DE-installation)
+- [Isolierte Arbeit in Gesprächen](DE-missions)
 - [MCP Internes](DE-mcp)
+- [Öffentliche Website](DE-publication)
 - [Prüfungen und Kontrollen](DE-checks)
 - [Relais von Abstürzen: Bericht ohne Konto GitHub](DE-crash-relay)
 - [Schildkrötenmaskottchen](DE-mascot)

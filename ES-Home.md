@@ -8,11 +8,13 @@
 
 Un IDE local para desarrollar con sus agentes: archivos, código, terminal, Git, plan en vivo y reanudar sesiones en el mismo espacio.
 
-**Liberación `0.1.0`Linux sólo para esta primera versión.** El paquete de compilación, pruebas y Debian se valida en el CI. Se requieren pruebas interactivas y conexiones de cuenta; véase [Estado de verificación](ES-validation).
+**Liberación `0.2.0`. Linux x86_Sólo 64.** El paquete de compilación, pruebas y Debian se valida en el CI. Se requieren pruebas interactivas y conexiones de cuenta; véase [Estado de verificación](ES-validation).
 
 La interfaz comienza en inglés. Las preferencias están disponibles en francés, español, portugués brasileño, alemán y excepciones de dominio. README y wiki presentan primero documentación en inglés; la versión francesa sigue siendo accesible por enlaces de idiomas.
 
-Paquetes y notas de lanzamiento se publican en el [página de lanzamiento `0.1.0`](https://github.com/OlivierLB/Galeata/releases/tag/v0.1.0) después del exitoso gasoducto de publicación.
+Paquetes y notas de lanzamiento se publican en el [página de lanzamiento `0.2.0`](https://github.com/OlivierLB/Galeata/releases/tag/v0.2.0) después del exitoso gasoducto de publicación.
+
+La versión `0.2.0` agrega misiones locales en copia privada con integración explícita por el piloto, la memoria del proyecto, la vista previa de Markdown y el hilo compartido de intercambios entre agentes. Las misiones aceptan grandes archivos preexistentes sin reescribirlos cuando no se cambian. El sitio público presenta la documentación en los cinco idiomas.
 
 <a id="documentation"></a>
 
@@ -24,6 +26,7 @@ Paquetes y notas de lanzamiento se publican en el [página de lanzamiento `0.1.0
 - [Git](ES-git)
 - [Configuración de la herramienta AI](ES-tool-configuration)
 - [Pruebas y cheques](ES-checks)
+- [Misiones locales](ES-missions)
 - [Contrato MCP](ES-mcp)
 - [Estado de verificación](ES-validation)
 - [Mascotas](ES-mascot)
@@ -34,6 +37,7 @@ Paquetes y notas de lanzamiento se publican en el [página de lanzamiento `0.1.0
 - [Seguridad](ES-security)
 - [Política de privacidad](ES-privacy)
 - [Traducción de la documentación](ES-translation)
+- [Sitio web público y publicación automática](ES-publication)
 
 <a id="fonctions-de-cette-version"></a>
 
